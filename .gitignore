@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+venv/
+.env
+.spyproject/
+
+*.pdf
+*.mp3
+*.wav
+
+chunks/
+output_book_text.txt
+temp_book_content.txt
+output/
