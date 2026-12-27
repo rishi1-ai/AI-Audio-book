@@ -1,3 +1,5 @@
 pdfplumber
-edge-tts
-nest_asyncio
+kokoro-onnx
+onnxruntime
+soundfile
+numpy

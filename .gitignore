@@ -1,14 +1,28 @@
+# Python
 __pycache__/
+*.pyc
+
+# Virtual environments
+.audiobook/
 .venv/
 venv/
 .env
-.spyproject/
 
-*.pdf
+# AI models
+model/
+*.onnx
+*.bin
+
+# Generated audio
 *.mp3
 *.wav
-
 chunks/
+output/
+
+# Books and temporary files
+*.pdf
 output_book_text.txt
 temp_book_content.txt
-output/
+
+# IDE
+.spyproject/
